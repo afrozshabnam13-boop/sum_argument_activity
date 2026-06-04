@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <h1>Finding sum of number by argument objects</h1>
+    <p id="result"></p>
+    <script>
+        function findsum() {
+            var i;
+            var sum = 0;
+            for (i = 0; i < arguments.length; i++) {
+                if (arguments[i] > sum) {
+                    sum = arguments[i];
+                }
+            }
+            return sum;
+        }
+        document.getElementById("result").innerHTML = findsum(21 + 34 + 45);
+    </script>
+</body>
+
+</html>
